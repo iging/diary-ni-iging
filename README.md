@@ -39,7 +39,7 @@ Diary ni Iging is a web app for personal journaling. Built with .NET 8.0 and Ent
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/diary-ni-iging.git
+   git clone https://github.com/iging/diary-ni-iging.git
    cd diary-ni-iging
    ```
 
